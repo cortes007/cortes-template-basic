@@ -1,0 +1,21 @@
+# dependencias y compilado
+node_modules/
+dist/
+
+# claves y variables de entorno (nunca al repo)
+.env
+.env.*
+!.env.example
+
+# despliegue y herramientas locales
+.vercel/
+*.log
+
+# sistema operativo
+.DS_Store
+Thumbs.db
+
+# copias de seguridad y exportaciones (pueden tener datos de clientes)
+backups/
+*.sql
+*.zip

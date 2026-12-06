@@ -1,0 +1,35 @@
+{
+  "nombre": "Moda Aurora",
+  "eslogan": "Ropa casual hecha en Medellín",
+  "whatsapp": "573001112233",
+  "instagram": "modaaurora.demo",
+  "horario": "Lunes a sábado, 9 a. m. a 7 p. m.",
+  "ubicacion": "Itagüí, Antioquia",
+  "avisoSuperior": "Envíos a todo el país · Pedidos por WhatsApp",
+  "heroImagen": "",
+  "heroTitulo": "Ropa para tus días,",
+  "heroTituloCursiva": "pensada para ti.",
+  "heroBoton": "Ver colección",
+  "categoriasTitulo": "Compra la nueva colección",
+  "categoriasVisuales": [
+    { "nombre": "Camisetas", "imagen": "", "filtro": "Camisetas" },
+    { "nombre": "Pantalones", "imagen": "", "filtro": "Pantalones" },
+    { "nombre": "Accesorios", "imagen": "", "filtro": "Accesorios" }
+  ],
+  "bandas": [
+    { "etiqueta": "Prendas esenciales", "titulo": "Lo básico, bien hecho", "texto": "Camisetas de algodón peinado y cortes que combinan con todo. Pensadas para repetir.", "enlaceTexto": "Comprar camisetas", "filtro": "Camisetas", "imagen1": "", "imagen2": "", "lado": "derecha" },
+    { "etiqueta": "Pantalones", "titulo": "Corte recto, caída limpia", "texto": "Denim y telas livianas con buen calce, para el trabajo y para el fin de semana.", "enlaceTexto": "Comprar pantalones", "filtro": "Pantalones", "imagen1": "", "imagen2": "", "lado": "izquierda" },
+    { "etiqueta": "Accesorios", "titulo": "El detalle que completa el look", "texto": "Gorras, morrales y pañuelos para terminar cada outfit.", "enlaceTexto": "Comprar accesorios", "filtro": "Accesorios", "imagen1": "", "imagen2": "", "lado": "derecha" }
+  ],
+  "frase": "Ropa casual hecha en Medellín.",
+  "bannerEspecial": { "etiqueta": "Nueva colección", "titulo": "Diciembre en Aurora", "texto": "Piezas nuevas con precio especial por tiempo limitado.", "boton": "Ver ofertas", "filtro": "Todos", "imagen": "" },
+  "marcaTitulo": "Ropa para el día a día",
+  "marcaTexto": "En Moda Aurora diseñamos prendas cómodas y fáciles de combinar, hechas en series cortas en nuestro taller de Itagüí.",
+  "confianza": [
+    { "icono": "envio", "titulo": "Envíos a todo el país", "texto": "Entrega en 2 a 4 días" },
+    { "icono": "cambio", "titulo": "Cambios sin costo", "texto": "Dentro de los 8 días" },
+    { "icono": "chat", "titulo": "Asesoría directa", "texto": "Escríbenos por WhatsApp" },
+    { "icono": "pago", "titulo": "Medios de pago", "texto": "Transferencia, Nequi y efectivo" }
+  ],
+  "colores": { "fondo": "#FFFFFF", "superficie": "#F3F3F1", "texto": "#161616", "acento": "#161616", "acentoTexto": "#FFFFFF" }
+}

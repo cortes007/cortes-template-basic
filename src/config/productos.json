@@ -1,0 +1,14 @@
+[
+  { "id": "1", "nombre": "Camiseta Aurora", "precio": 65000, "precioAnterior": 79000, "categoria": "Camisetas", "nuevo": true },
+  { "id": "2", "nombre": "Camiseta Lino Bruma", "precio": 72000, "categoria": "Camisetas" },
+  { "id": "3", "nombre": "Camiseta Rayas Norte", "precio": 68000, "categoria": "Camisetas", "nuevo": true },
+  { "id": "4", "nombre": "Camiseta Esencial Hueso", "precio": 52000, "categoria": "Camisetas" },
+  { "id": "5", "nombre": "Jean Recto 90", "precio": 128000, "precioAnterior": 149000, "categoria": "Pantalones" },
+  { "id": "6", "nombre": "Pantalón Sastre Arena", "precio": 115000, "categoria": "Pantalones", "nuevo": true },
+  { "id": "7", "nombre": "Jogger Noche", "precio": 89000, "categoria": "Pantalones", "agotado": true },
+  { "id": "8", "nombre": "Pantalón Cargo Tierra", "precio": 119000, "categoria": "Pantalones" },
+  { "id": "9", "nombre": "Gorra Lona", "precio": 45000, "categoria": "Accesorios", "nuevo": true },
+  { "id": "10", "nombre": "Morral Ruta", "precio": 98000, "precioAnterior": 115000, "categoria": "Accesorios" },
+  { "id": "11", "nombre": "Pañuelo Aurora", "precio": 32000, "categoria": "Accesorios" },
+  { "id": "12", "nombre": "Cinturón Cuero", "precio": 76000, "categoria": "Accesorios", "agotado": true }
+]
